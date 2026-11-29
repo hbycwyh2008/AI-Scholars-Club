@@ -81,6 +81,16 @@ NOAI / IOAI / Kaggle work belongs primarily in **L3** after students can already
 
 See the **[NOAI / Bohrium Competition Practice Guide](07_Competition_Projects/NOAI_Bohrium_Practice_Guide.md)** for selected practice links, recommended timing, and skills to assess.
 
+## Interactive ML & DL Manual Calculation Labs
+
+A supplementary practice resource for **L2 (Labs 01–09)** and **L3 (Labs 10–14)**, with small numerical examples, step-by-step manual calculations, immediate feedback, mathematical derivations, and visualizations. Iterative labs also support automatic updates. Lab 01 includes the original linear regression and gradient descent experiment (V8).
+
+- [Complete 14-lab HTML source](docs/manual-labs/index.html) — download and open in a browser for offline use.
+- Online classroom URL after GitHub Pages is enabled: `https://hbycwyh2008.github.io/AI-Scholars-Club/manual-labs/`
+- Teacher setup: repository **Settings → Pages → Deploy from a branch → main → /docs → Save**.
+
+Use the labs for conceptual demonstrations first, then independent manual calculation. They supplement, rather than replace, the existing level output and evidence requirements.
+
 ## Repository Navigation
 
 - **[Course Plan](AI-Scholars-Club_Course-Plan.md)** — canonical L1–L4 framework
