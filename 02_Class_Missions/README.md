@@ -1,28 +1,8 @@
 # Class Missions — Start Here
 
-## Current IOAI-Focused Route
+## L1–L4 Mission Selection
 
-The numbered folders at the top of this directory now match the teaching order for the current IOAI-focused pathway:
-
-```text
-00_Orientation_and_Evidence
-→ 01_AI_History_and_Thinking_Humans
-→ 02_CodeHS_Data_Science_with_Python
-→ 03_CodeHS_Advanced_Python_and_AI_Programming
-→ 04_ML_Workflow_Bootcamp
-→ 05_Andrew_Ng_ML_Model_Labs
-→ later deep-learning / evaluation / competition resources
-```
-
-The critical ordering rule is:
-
-**AI History first; CodeHS Python/data work second.**
-
-Students first build the AI conceptual map with Melanie Mitchell, then move into CodeHS Data Science with Python and selected Advanced Python / AI Programming.
-
-For the complete IOAI sequence through AAAMLP, evaluation/tuning, deep learning, PyTorch, and competition projects, use the **[IOAI Core Learning Path](../00_Course_Overview/IOAI_Core_Learning_Path.md)** and the [student IOAI mission map](IOAI_Core_Pathway/README.md).
-
-For the general club, use the **[Club Pathway G10–G12](../00_Course_Overview/Club_Pathway_G10-G12.md)** and the **[AI Scholars Club Course Plan](../AI-Scholars-Club_Course-Plan.md)**.
+Use the [Canonical Course Plan](../AI-Scholars-Club_Course-Plan.md) to select missions according to student readiness. L1 uses AI literacy and Python; L2 uses data work, ML workflow and model labs; L3 uses DL, PyTorch and unfamiliar competition challenges. Folder numbers identify reusable resources, not promotion requirements.
 
 ## Shared Learning Cycle
 
@@ -49,7 +29,7 @@ The formal task-recognition routine starts in Unit 2:
 input → output → labels? → task type → baseline → metric
 ```
 
-## Legacy 78-Session Compatibility Resources
+## Compatibility Resources (not a required route)
 
 The previous early phases are retained only for remediation, migration, and historical 78-session compatibility. Their names begin with `Legacy_` so they cannot be mistaken for the current teaching order:
 

@@ -102,4 +102,4 @@ Use the labs for conceptual demonstrations first, then independent manual calcul
 - [Resources](05_Resources/)
 - [Assessment](04_Assessment/)
 
-Older G10–G12 and session-based documents remain useful implementation references, but the **L1–L4 framework is the canonical progression model**.
+The superseded grade-based pathway is preserved in the pre-cleanup archive branch. Remaining session-based materials are reusable teaching and compatibility resources only; the **L1–L4 framework is the sole progression model**.

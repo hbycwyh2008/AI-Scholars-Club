@@ -1,22 +1,14 @@
 # Repository Architecture Manifest
 
-## Redesign Status (2026-08)
+## Canonical Framework
 
-| Layer | Target state | Current state |
-|---|---|---|
-| **Club identity** | G10–G12 AI Scholars Club | Planning docs complete; legacy competition framing deprecated as default |
-| **Canonical route** | 72 sessions / 3 year bands | [Club_Pathway_G10-G12.md](00_Course_Overview/Club_Pathway_G10-G12.md) |
-| **Machine-readable target** | `curriculum_spec_v5_target.json` | Published |
-| **Legacy CI spec** | `curriculum_spec.json` v4, 78 sessions | Still drives validators and existing launchers |
-| **Lesson packets** | `Year_A_G10/` … `Year_C_G12/` | Not yet authored; legacy phase folders are resource bank |
+The [L1–L4 Course Plan](AI-Scholars-Club_Course-Plan.md) is the sole curriculum and promotion authority. Session-based specifications and tools below are compatibility infrastructure, not grade-based progression requirements.
 
-## Canonical Architecture (transition)
+## Compatibility Architecture
 
 | Layer | Current state |
 |---|---|
 | Machine-readable source of truth (legacy CI) | `curriculum_spec.json` schema version 4 |
-| Machine-readable target (club) | `curriculum_spec_v5_target.json` schema version 5 |
-| Scheduled pathway (target) | 72 Sessions across three year bands |
 | Scheduled pathway (legacy bank) | 78 Sessions across nine numbered Phase folders |
 | Canonical lesson storage | directly inside the relevant Phase folder |
 | Canonical launcher targets | 101 unique phase-local Markdown packets |
@@ -31,7 +23,7 @@
 | Andrew ML mathematics bridge | Sessions 41–43 |
 | D2L concept-to-code bridge | six required packets embedded in Sessions 61, 62, 63, 65, 66, and 68 |
 
-## Source Priority
+## Compatibility Tool Source Priority
 
 1. `curriculum_spec.json` — counts, Phase ranges, exact routes, dependencies, checkpoints, operational tools, progress contract, mastery thresholds, and evidence boundaries;
 2. `student_progress.schema.json` — private student-state shape and privacy-safe fields;
@@ -49,7 +41,7 @@
 
 The executable routes, progress records, reports, drills, and mastery records support the canonical pathway; they do not create parallel canonical Sessions or replace launchers.
 
-## Pathway Dependency Contract
+## Legacy Tool Pathway Dependency Contract
 
 - NOAI Round 1 contains 45 Sessions and completes Session 57 before Session 58.
 - NOAI Round 2 recovers Sessions 32 and 47, then continues through Sessions 59–78 without repeating Round 1 Sessions.

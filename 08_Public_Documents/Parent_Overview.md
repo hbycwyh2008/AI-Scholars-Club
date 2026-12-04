@@ -1,26 +1,9 @@
 # Parent Overview
 
-**AI Scholars Club** is a three-year G10–G12 programme on the school's AI specialization track. Students build machine-learning literacy, responsible-AI judgment, computer vision skills (including robotics applications), and a portfolio capstone suitable for college and internship applications.
+AI Scholars Club is a multi-year competency-based AI pathway: AI literacy and Python (L1), applied machine learning (L2), advanced AI and competition problem solving (L3), and research (L4).
 
-## What students gain
+Students progress through demonstrated ability rather than age, attendance or course completion. Beginners can enter L1 with no previous AI or Python experience. Stronger students may enter an advanced level after readiness assessment. L4 is qualification/invitation-based.
 
-- reproducible data and modeling workflows
-- ethics and AI-literacy discussions grounded in real cases
-- applied projects with presentations and peer review
-- optional competition preparation for motivated students (NOAI, IOAI, Kaggle) — **not required** for programme completion
+Progress evidence includes independent coding, reproducible projects, experiments, explanations and presentations. NOAI, CAICP and IOAI practice supports readiness but does not guarantee competition qualification, awards or admissions.
 
-## How progress is measured
-
-Progress is shown through **portfolio evidence** — code students can rebuild, written analyses, model cards, ethics briefs, and showcase presentations — not attendance alone.
-
-## Prerequisites
-
-Students are expected to have completed **G8 Software Design, Development & AI** and **G9 AP Computer Science Principles** before joining the club.
-
-## Time commitment
-
-Roughly one 75-minute after-school session per week across three academic years (72 core sessions), with modest reading or notebook work between sessions during project phases.
-
-## Questions
-
-See [Student Overview](Student_Overview.md) and [Club Pathway summary](Competition_Pathway.md).
+See [L1–L4 Pathway](Competition_Pathway.md) and [Canonical Course Plan](../AI-Scholars-Club_Course-Plan.md).

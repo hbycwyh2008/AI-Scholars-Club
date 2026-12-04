@@ -1,56 +1,21 @@
 # Student Start Here
 
-You are in **AI Scholars Club** — a three-year G10–G12 pathway to become a thoughtful AI practitioner with a real portfolio.
+AI Scholars Club is a competency-based pathway. You may start without prior AI or Python experience; equivalent readiness can be assessed for advanced entry.
 
-Your teacher assigns **one year band, one session, and one evidence task at a time**.
-
-## Your Route
-
-| Year | What you build |
+| Level | What you demonstrate |
 |---|---|
-| **G10 (Year A)** | Data skills, classical ML, ethics, first scholar project |
-| **G11 (Year B)** | PyTorch, computer vision, robotics vision, applied demo |
-| **G12 (Year C)** | Advanced AI, responsible deployment, capstone showcase |
+| L1 | Explain AI and independently write basic Python |
+| L2 | Build and evaluate a reproducible ML project |
+| L3 | Independently solve unfamiliar AI problems |
+| L4 | Reproduce and extend research (qualified/invited students) |
 
-Full sequence: [Club Pathway G10–G12](00_Course_Overview/Club_Pathway_G10-G12.md)
+Your teacher assigns a suitable mission and evidence task. Course completion is not promotion.
 
-## Before You Start
+## Start
 
-You should have completed:
-
-- **G8** — Software Design, Development & AI (Python, web, HCI, GitHub, AI literacy)
-- **G9** — AP Computer Science Principles
-
-If you are missing pieces, Session 3 is a **diagnostic** — your teacher will assign short gap-fill, not a full repeat of earlier grades.
-
-## Every Class
-
-```text
-Skill Warm-up → Talk Robin 1 → Entry Check → Core Pattern
-→ Guided Practice → Independent Rebuild → Talk Robin 2 + Evidence
-```
-
-You learn by **rebuilding and explaining**, not by copying once.
-
-## What You Keep
-
-Maintain a **portfolio** with:
-
-- notebooks and code you can rebuild
-- model cards and error analyses
-- ethics briefs and AI disclosure notes
-- project presentations and peer feedback
-
-## Competitions
-
-NOAI, IOAI, and Kaggle are **optional** — extra sessions for students who want contest prep after Year B. They are **not required** to be an AI Scholar.
-
-## Where to Go Next
-
+- [Canonical Course Plan](AI-Scholars-Club_Course-Plan.md)
+- [Setup and evidence](01_Student_Start/README.md)
 - [Class Missions](02_Class_Missions/README.md)
 - [Learning Outcomes](00_Course_Overview/Learning_Outcomes.md)
-- [Student Mastery Dashboard](01_Student_Start/07_Mastery_Dashboard.md)
 
-## AI Use
-
-Use AI to learn — not to skip thinking. Disclose help. Rebuild key work yourself. See the AI Use Policy poster in `08_Public_Documents/posters/`.
+Learn → Practice → Rebuild → Share. Keep your code, notebooks, experiment records, explanations and reflections. Disclose AI assistance and reconstruct essential work yourself. Competition practice is primarily L3; selected earlier practice is for diagnosis and skill development.
