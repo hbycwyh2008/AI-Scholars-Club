@@ -103,3 +103,8 @@ Use the labs for conceptual demonstrations first, then independent manual calcul
 - [Assessment](04_Assessment/)
 
 The superseded grade-based pathway is preserved in the pre-cleanup archive branch. Remaining session-based materials are reusable teaching and compatibility resources only; the **L1–L4 framework is the sole progression model**.
+
+
+## ML Project Roadmap — Google Colab
+
+[Real-data projects aligned to Andrew Ng Course 1–3](06_Starter_Notebooks/ML_Project_Roadmap/README.md) — student editions with explanations, TODO tasks, experiments and evidence checks. Complete Projects 01–02 during Course 1; review project R and model comparison during Course 2.
