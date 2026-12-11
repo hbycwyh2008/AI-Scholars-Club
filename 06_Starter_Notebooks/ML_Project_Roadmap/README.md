@@ -14,4 +14,12 @@ Aligned to the 2026-10-27 AI Scholars Club real-data project roadmap (4 core pro
 | 07 | C3 Week 2 | [MovieLens Recommendation / 电影推荐](07_MovieLens_Recommendation_Student.ipynb) | [Open in Colab](https://colab.research.google.com/github/hbycwyh2008/AI-Scholars-Club/blob/main/06_Starter_Notebooks/ML_Project_Roadmap/07_MovieLens_Recommendation_Student.ipynb) |
 | 08 | C3 Week 3 (optional extension) | [Lunar Lander / 强化学习实验](08_Lunar_Lander_Reinforcement_Learning_Student.ipynb) | [Open in Colab](https://colab.research.google.com/github/hbycwyh2008/AI-Scholars-Club/blob/main/06_Starter_Notebooks/ML_Project_Roadmap/08_Lunar_Lander_Reinforcement_Learning_Student.ipynb) |
 
+### Course 1 weekly focus
+
+- **Week 1 — Introduction to Machine Learning and Univariate Linear Regression:** supervised vs. unsupervised learning, the regression model, Cost Function, Gradient Descent, and basic learning-rate intuition.
+- **Week 2 — Regression with Multiple Input Variables:** multiple linear regression, vectorization, Gradient Descent in practice, Feature Scaling, checking convergence and choosing a learning rate, Feature Engineering, and Polynomial Regression.
+- **Week 3 — Classification:** Logistic Regression, decision boundary, classification cost function, Gradient Descent, overfitting, and Regularization.
+
+Project 01 is the applied integration project for Weeks 1–2. It focuses on regression and controlled optimization/feature experiments; **regularization is not a Bike Sharing Week 1–2 task**. Project 02 is the Week 3 classification project and includes L2 regularization in logistic regression. Manual lab 01G is grouped under Week 3 as a short mathematical bridge to regularization.
+
 R is a review of Projects 01–03. Projects 05–07 are selected extension labs; 08 is optional for the current NOAI/CAICP schedule. Finish 01 and 02 alongside Course 1 before staged mock exams. All external datasets require network access; teachers should pilot the Colab runtime before assignment.
