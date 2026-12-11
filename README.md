@@ -85,7 +85,11 @@ See the **[NOAI / Bohrium Competition Practice Guide](07_Competition_Projects/NO
 
 A supplementary practice resource with 23 experiments: the original 14 (L2: 01–09; L3: 10–14), plus 9 linear regression mini labs (01A–01I). The desktop sidebar and its groups can collapse independently; the mobile selector is grouped. Lab 01 retains the original V8 interactive training and automatic iteration, now with explicit whiteboard-style computation chains and per-edge derivative inputs. Gradient-based mini labs use the same sequence: prediction, error, squared loss, local derivatives, chain products, batch gradient, simultaneous parameter updates.
 
-**Course 1 Week 1–2:** 01 → 01A (multiple regression) → 01B (learning rate) → 01C (scaling formulas) → 01D (scaling and gradient descent) → 01E (feature engineering) → 01F (polynomial regression) → [Bike Sharing project](06_Starter_Notebooks/ML_Project_Roadmap/01_Bike_Sharing_Regression_Student.ipynb). 01G (regularization), 01H (cross-validation), and 01I (error analysis) are optional extensions; regularization belongs to Week 3 or later.
+**Course 1 Week 1:** 01 — univariate linear regression, Cost Function, and Gradient Descent.
+
+**Course 1 Week 2:** 01A (multiple linear regression and vectorization) → 01B (learning-rate selection and convergence) → 01C (scaling formulas) → 01D (scaling and gradient descent) → 01E (feature engineering) → 01F (polynomial regression). The [Bike Sharing project](06_Starter_Notebooks/ML_Project_Roadmap/01_Bike_Sharing_Regression_Student.ipynb) integrates the Week 1–2 methods.
+
+**Course 1 Week 3:** 01G (L2 regularization) supports the Logistic Regression and overfitting unit; the [Iris Binary Classification project](06_Starter_Notebooks/ML_Project_Roadmap/02_Iris_Binary_Classification_Student.ipynb) applies L2 regularization in logistic regression. 01H (cross-validation) and 01I (error analysis) remain optional extensions, not Week 1–2 requirements.
 
 - [Complete 23-lab HTML source](docs/manual-labs/index.html) — download and open in a browser for offline use.
 - Online classroom URL after GitHub Pages is enabled: `https://hbycwyh2008.github.io/AI-Scholars-Club/manual-labs/`
