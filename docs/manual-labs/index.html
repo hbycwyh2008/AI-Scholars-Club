@@ -67,35 +67,35 @@ add({id:'attention',name:'自注意力机制',en:'Scaled Dot-Product Self-Attent
  const update=(a,w,b,alpha,title='同时更新参数 → 验证')=>S(title,'使用全部旧参数梯度，再重新计算 J。',[...a.nw.map((v,j)=>F('新 w'+(j+1),w[j]+'−'+alpha+'×∂J/∂w'+(j+1),v)),F('新 b',b+'−'+alpha+'×∂J/∂b',a.nb),F('新 J','用更新后的参数重新计算',a.after)]);
  const trace=(a,w,b,alpha)=>[forward(a),local(a),aggregate(a),update(a,w,b,alpha)];
  const lab=(id,name,en,desc,build,optional=false)=>add({id,name,en,group:'MINI',desc,optional,init:()=>({n:0}),build});
- lab('mini-multi','多变量线性回归','Multiple Linear Regression','必做 · 手算两个特征的完整梯度下降。',()=>{
+ lab('mini-multi','多变量线性回归','Multiple Linear Regression','Week 2 · 多输入特征、向量化表示与完整梯度下降。',()=>{
  const D=[[[1,0],2],[[0,1],3]],w=[0,0],b=0,alpha=.2,a=step(D,w,b,alpha);
  return{context:table(['x₁','x₂','y'],D.map(([x,y])=>[...x,y]))+formula('ŷ=w₁x₁+w₂x₂+b；w₁=w₂=b=0；α=0.2'),derivation:chain(true,true),stages:trace(a,w,b,alpha),viz:()=>table(['参数','更新前','更新后'],[['w₁',0,a.nw[0]],['w₂',0,a.nw[1]],['b',0,a.nb],['J',a.J,a.after]])+note('增加一个特征，新增哪个偏导？更新规则是否改变？')};
  });
- lab('mini-lr','学习率与收敛','Learning Rate & Convergence','必做 · 固定数据和初始参数，只改变学习率。',()=>{
+ lab('mini-lr','学习率与收敛','Learning Rate & Convergence','Week 2 · 比较学习率、观察成本曲线与收敛。',()=>{
  const D=[[[1],2],[[2],4]],rates=[.04,.4,1],J=w=>calc(D,[w],0).J,g=w=>calc(D,[w],0).dw[0];
  const runs=rates.map(alpha=>{let w=0,pts=[[0,J(w)]];for(let i=1;i<=6;i++){w-=alpha*g(w);pts.push([i,J(w)])}return{alpha,pts,nw:-alpha*g(0)}});
  return{context:table(['x','y'],D.map(([x,y])=>[x[0],y]))+formula('ŷ=wx，固定 b=0，初始 w=0；α=0.04 / 0.4 / 1'),derivation:chain(false,false)+derive('本例的成本曲线',formula('J=1.25(w−2)²')),stages:[forward(calc(D,[0],0)),local(calc(D,[0],0),false),aggregate(calc(D,[0],0),false),S('分别更新一次','每组从 w=0 出发。',runs.flatMap(q=>[F(`α=${q.alpha}：新 w`,'w−α×梯度',q.nw),F(`α=${q.alpha}：新 J`,'重新代入 J',J(q.nw))])),S('比较','用 1/2/3 表示上面的学习率。',[F('哪组首轮成本最低？','1/2/3',2),F('哪组成本增大？','1/2/3',3)])],viz:()=>plot([],runs.map((q,i)=>({pts:q.pts,color:colors[i]})),[],'轮次','J')+'<p>蓝：0.04（慢）；橙：0.4（本例一步到最低点）；紫：1（发散）。</p>'+table(['α','初始 J','第1轮 J','第6轮 J'],runs.map(q=>[q.alpha,q.pts[0][1],q.pts[1][1],q.pts[6][1]]))+note('训练损失收敛不等于验证误差最小。')};
  });
- lab('mini-scale','三种特征缩放','Feature Scaling Formulas','必做 · Min–Max、Mean Normalization、Z-score。',()=>{
+ lab('mini-scale','三种特征缩放','Feature Scaling Formulas','Week 2 · Min–Max、Mean Normalization、Z-score。',()=>{
  const x=[2,2,6,6],v=8,mu=mean(x),lo=2,hi=6,range=4,sd=Math.sqrt(mean(x.map(t=>(t-mu)**2))),modes=[['Min–Max',t=>(t-lo)/range,'(x−min)/(max−min)'],['Mean Normalization',t=>(t-mu)/range,'(x−μ)/(max−min)'],['Z-score',t=>(t-mu)/sd,'(x−μ)/σ']];
  return{context:table(['训练样本','x'],x.map((t,i)=>[i+1,t]))+formula('新验证样本 x=8；只使用训练集统计量。'),stages:[S('训练统计量','先计算均值、范围、总体标准差。',[F('min','最小值',lo),F('max','最大值',hi),F('范围','max−min',range),F('均值 μ','Σx/m',mu),F('方差','Σ(x−μ)²/m',sd*sd),F('标准差 σ','√方差',sd)]),...modes.map(([name,fn,rule])=>S(name,'用同一组训练统计量转换数据。',[F('训练 x=2',rule,fn(2)),F('训练 x=6',rule,fn(6)),F('验证 x=8',rule,fn(v))]))],viz:()=>table(['方法','训练 x=2','训练 x=6','验证 x=8'],modes.map(([name,fn])=>[name,fn(2),fn(6),fn(v)]))+note('为什么验证集不能参与拟合缩放器？验证值可以超出训练范围。常量特征分母为零时须单独处理。')};
  });
- lab('mini-scale-gd','缩放与梯度下降','Scaling & Gradient Descent','必做 · 同样的学习率，对比缩放前后更新。',()=>{
+ lab('mini-scale-gd','缩放与梯度下降','Scaling & Gradient Descent','Week 2 · 固定学习率，对比缩放前后的梯度下降。',()=>{
  const D=[[[-1,-10],-3],[[1,-10],-1],[[-1,10],1],[[1,10],3]],scaled=D.map(([x,y])=>[[x[0],x[1]/10],y]),a=step(D,[0,0],0,.1),z=step(scaled,[0,0],0,.1);
  return{context:table(['x₁','x₂','y'],D.map(([x,y])=>[...x,y]))+formula('w₁=w₂=b=0；α=0.1；μ₁=μ₂=0，σ₁=1，σ₂=10；仅缩放 X。'),derivation:chain(true,true),stages:[S('转换特征','Z-score。',[F('第一行 x₁′','−1/1',-1),F('第一行 x₂′','−10/10',-1),F('最后一行 x₂′','10/10',1)]),...[[a,'未缩放'],[z,'已缩放']].flatMap(([q,name])=>[forward(q,name+'：预测与平方损失'),local(q,true,name+'：逐箭头求导'),aggregate(q,true,name+'：汇总梯度'),update(q,[0,0],0,.1,name+'：更新')])],viz:()=>table(['条件','初始 J','∂J/∂w₁','∂J/∂w₂','新 J'],[['Raw',a.J,...a.dw,a.after],['Scaled',z.J,...z.dw,z.after]])+note('为什么同一个学习率在未缩放时可能发散？缩放主要改善优化，不保证泛化。')};
  });
- lab('mini-features','特征工程','Feature Engineering','必做 · 构造有意义的特征，在相同验证集上比较。',()=>{
+ lab('mini-features','特征工程','Feature Engineering','Week 2 · 构造有意义的输入特征，并用相同验证集比较。',()=>{
  const D=[[2,4,8],[3,2,6],[4,5,20]],rows=D.map(([l,w,y])=>({l,w,y,a:l*w,p:3*l,q:l*w}));
  return{context:table(['长度 l','宽度 w','真实面积 y'],D)+formula('给定两个候选：原模型 ŷ=3l；工程模型 ŷ=A，A=l×w。参数已给定，不在验证样本上拟合。'),stages:[S('构造特征','从输入构造，不读取目标。',rows.map((r,i)=>F(`样本${i+1}：A`,'l×w',r.a))),S('预测与误差','同一验证集。',rows.flatMap((r,i)=>[F(`样本${i+1}：原 ŷ`,'3l',r.p),F(`样本${i+1}：新 ŷ`,'A',r.q),F(`样本${i+1}：原 e²`,'(3l−y)²',(r.p-r.y)**2)])),S('比较 RMSE','用相同指标比较。',[F('原模型 RMSE','√mean(e²)',Math.sqrt(mean(rows.map(r=>(r.p-r.y)**2)))),F('新模型 RMSE','√mean(e²)',Math.sqrt(mean(rows.map(r=>(r.q-r.y)**2))))])],viz:()=>table(['l','w','y','原预测','新预测'],rows.map(r=>[r.l,r.w,r.y,r.p,r.q]))+note('Bike Sharing 可以构造哪些输入特征？面积案例只是演示，不保证任何新特征都有效。')};
  });
- lab('mini-poly','多项式回归','Polynomial Regression','必做 · x² 是新特征，仍然使用多变量线性模型求导。',()=>{
+ lab('mini-poly','多项式回归','Polynomial Regression','Week 2 · 加入 x² 等多项式特征；模型对参数仍然线性。',()=>{
  const D=[[[0,0],0],[[2,4],4]],w=[0,0],b=0,alpha=.1,a=step(D,w,b,alpha);
  return{context:table(['训练 x','训练 y'],[[0,0],[2,4]])+formula('ŷ=w₁x+w₂x²+b；初始 w₁=w₂=b=0，α=0.1'),derivation:chain(true,true),stages:[S('构造 x²','多项式特征。',[F('x=0 时 x²','0²',0),F('x=2 时 x²','2²',4)]),...trace(a,w,b,alpha),S('独立比较两个给定候选','以下不是上一步更新所得参数；两个候选均拟合训练点。验证点 (1,1)、(3,9)。',[F('ŷ=2x 的验证 MSE','[(2−1)²+(6−9)²]/2',5),F('ŷ=x² 的验证 MSE','[(1−1)²+(9−9)²]/2',0)])],viz:()=>plot([{x:0,y:0},{x:2,y:4},{x:1,y:1,color:'#d97736'},{x:3,y:9,color:'#d97736'}],[{pts:[[0,0],[3,6]],color:'#3478c5'},{pts:Array.from({length:31},(_,i)=>[i/10,(i/10)**2]),color:'#087f75'}],[],'x','y')+'<p>蓝线：2x；青线：x²；橙点：验证。</p>'+note('对参数仍然线性，梯度与多变量回归同理。')};
  });
- lab('mini-reg','L2 正则化','Regularization · Optional','选做 · Week 3 / 后续拓展；手算正则项与梯度更新。',()=>{
+ lab('mini-reg','L2 正则化','Regularization · Week 3','Week 3 · 正则化基础；配合 Logistic Regression 学习。',()=>{
  const D=[[[1],2],[[2],4]],w=[3],b=0,a=calc(D,w,b),rows=[0,2,8].map(l=>{let p=l*9/4,g=a.dw[0]+l*3/2;return{l,p,total:a.J+p,g,nw:3-.1*g,nb:-.1*a.db}});
  return{context:table(['x','y'],D.map(([x,y])=>[x[0],y]))+formula('ŷ=wx+b；w=3,b=0,α=0.1；Jreg=Jdata+λw²/(2m)，不惩罚 b。'),derivation:chain(false,true)+derive('额外路径：正则项',formula('w → w² → λw²/(2m)；每条箭头求导：2w 和 λ/(2m)；相乘得 λw/m')+formula('∂Jreg/∂w=∂Jdata/∂w+λw/m；∂Jreg/∂b=∂Jdata/∂b')),stages:[forward(a),local(a),aggregate(a,true,'原始数据损失与梯度'),...rows.map(q=>S('λ='+q.l,'每次使用相同旧参数。',[F('惩罚项','λw²/(2m)',q.p),F('∂(w²)/∂w','2w',6),F('∂Penalty/∂(w²)','λ/(2m)',q.l/4),F('∂Penalty/∂w','两项相乘',q.l*3/2),F('Jreg','Jdata+penalty',q.total),F('∂Jreg/∂w','∂Jdata/∂w+λw/m',q.g),F('新 w','3−0.1×新梯度',q.nw),F('新 b','0−0.1×原b梯度',q.nb)]))],viz:()=>table(['λ','惩罚项','总成本','新 w','新 b'],rows.map(q=>[q.l,q.p,q.total,q.nw,q.nb]))+note('此处只展示单次更新，实际用验证集选择 λ；不同 λ 的训练目标值不能直接作为选择依据。')};
- },true);
+ });
  lab('mini-cv','交叉验证','Cross-Validation · Optional','选做 · 手算三折交叉验证的均值基线。',()=>{
  const y=[2,4,6,8,10,12],rows=[[0,1],[2,3],[4,5]].map(ids=>{let train=y.filter((_,i)=>!ids.includes(i)),v=ids.map(i=>y[i]),p=mean(train),mse=mean(v.map(t=>(p-t)**2));return{train,v,p,mse}});
  return{context:table(['独立样本','y','验证折'],y.map((t,i)=>[i+1,t,Math.floor(i/2)+1]))+formula('每折用另外四个样本训练均值基线；本例假设样本无时间依赖。'),stages:rows.map((q,i)=>S('Fold '+(i+1),'训练：'+q.train.join(', ')+'；验证：'+q.v.join(', '),[F('训练均值','Σy_train/4',q.p),...q.v.map((v,j)=>F(`验证样本${j+1}平方误差`,'(训练均值−y)²',(q.p-v)**2)),F('本折 MSE','mean(e²)',q.mse)])).concat([S('汇总','各折样本数相同。',[F('平均验证 MSE','Σfold MSE/3',mean(rows.map(q=>q.mse))),F('合并验证 RMSE','√平均 MSE',Math.sqrt(mean(rows.map(q=>q.mse))))])]),viz:()=>table(['Fold','训练均值','验证 MSE'],rows.map((q,i)=>[i+1,q.p,q.mse]))+note('每折重新拟合预处理与模型；Bike Sharing 有时间顺序，应考虑时间顺序验证。')};
@@ -137,11 +137,14 @@ window.addEventListener('resize',resizeLinear);
 
 const miniList=labs.filter(l=>l.group==='MINI');
 const oldList=labs.filter(l=>l.group!=='MINI');
-const originalLinear={id:'linear',name:'线性回归与梯度下降',en:'Linear Regression · Chain Rule'};
+const originalLinear={id:'linear',name:'线性回归与梯度下降',en:'Univariate Linear Regression · Gradient Descent'};
 const labNumber=l=>l.id==='linear'?'01':l.group==='MINI'?'01'+String.fromCharCode(65+miniList.indexOf(l)):String(oldList.indexOf(l)+2).padStart(2,'0');
+const week2Ids=new Set(['mini-multi','mini-lr','mini-scale','mini-scale-gd','mini-features','mini-poly']);
 const groups=[
- {name:'Week 1–2 · 线性回归必做',items:[originalLinear,...miniList.filter(l=>!l.optional)],open:true},
- {name:'线性回归 · 选做拓展',items:miniList.filter(l=>l.optional),open:false},
+ {name:'Week 1 · 单变量线性回归',items:[originalLinear],open:true},
+ {name:'Week 2 · 多变量回归与特征改进',items:miniList.filter(l=>week2Ids.has(l.id)),open:true},
+ {name:'Week 3 · Logistic Regression & Regularization',items:miniList.filter(l=>l.id==='mini-reg'),open:false},
+ {name:'选做 · 后续拓展',items:miniList.filter(l=>l.optional),open:false},
  {name:'L2 · 其他机器学习',items:oldList.filter(l=>l.group==='ML'),open:false},
  {name:'L3 · 深度学习',items:oldList.filter(l=>l.group==='DL'),open:false}
 ];
