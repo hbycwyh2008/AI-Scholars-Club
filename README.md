@@ -83,7 +83,7 @@ See the **[NOAI / Bohrium Competition Practice Guide](07_Competition_Projects/NO
 
 ## Interactive ML & DL Manual Calculation Labs
 
-A supplementary practice resource with 23 experiments: the original 14 (L2: 01–09; L3: 10–14), plus 9 linear regression mini labs (01A–01I). The desktop sidebar and its groups can collapse independently; the mobile selector is grouped. The original Lab 01 V8 remains unchanged.
+A supplementary practice resource with 23 experiments: the original 14 (L2: 01–09; L3: 10–14), plus 9 linear regression mini labs (01A–01I). The desktop sidebar and its groups can collapse independently; the mobile selector is grouped. Lab 01 retains the original V8 interactive training and automatic iteration, now with explicit whiteboard-style computation chains and per-edge derivative inputs. Gradient-based mini labs use the same sequence: prediction, error, squared loss, local derivatives, chain products, batch gradient, simultaneous parameter updates.
 
 **Course 1 Week 1–2:** 01 → 01A (multiple regression) → 01B (learning rate) → 01C (scaling formulas) → 01D (scaling and gradient descent) → 01E (feature engineering) → 01F (polynomial regression) → [Bike Sharing project](06_Starter_Notebooks/ML_Project_Roadmap/01_Bike_Sharing_Regression_Student.ipynb). 01G (regularization), 01H (cross-validation), and 01I (error analysis) are optional extensions; regularization belongs to Week 3 or later.
 
