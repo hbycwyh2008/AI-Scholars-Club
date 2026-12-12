@@ -27,3 +27,7 @@ R is a review of Projects 01–03. Projects 05–07 are selected extension labs;
 ### Model Analysis & Diagnosis — Course 2 Week 3
 
 Use the [selected video and practice map](../../05_Resources/Model_Analysis_and_Diagnosis_Video_Map.md) alongside project R. Andrew Ng provides the core diagnostic concepts; selected Inria MOOC examples provide code practice; Stanford CS229 is an advanced extension. These resources do not add required experiments to Project 01.
+
+### Project 01 — Classroom training schedule
+
+[60-Minute Cumulative Training Plan](../../09_Teacher_Planning/Bike_Sharing_60min_Training_Plan.md): six code batches across the first three cumulative lessons, followed by TODO-only, framework-only and blank-Notebook reconstruction. Six 60-minute lessons; optional experiments remain separate.
