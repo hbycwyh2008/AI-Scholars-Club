@@ -21,16 +21,14 @@ Prerequisites: basic Python, Pandas and the Week 1–2 mathematical mini labs. R
 
 Dataset Setup and provided self-check cells are not counted as independent coding tasks.
 
-## Six lessons × 60 minutes (360 minutes total)
+## Four lessons × 60 minutes (240 minutes total)
 
 | Lesson | Focus and scaffolding | Target by end |
 |---|---|---|
 | 1 | Guided batches 1–3, attempt → correct → rebuild | Data acquisition, EDA, dates, features, chronological split and baseline validation (7 cells) |
-| 2 | Rebuild lesson 1; guided batch 4 | Full initial model through E2 (12 cumulative cells) |
-| 3 | Rebuild lessons 1–2; guided batches 5–6 | Complete core workflow through final testing (19 cumulative cells) |
-| 4 | TODO-only reconstruction | All 19 cells without viewing the teacher solution; detailed TODOs allowed |
-| 5 | Framework-only reconstruction | All 19 cells from task headings and framework, without detailed TODOs |
-| 6 | Blank Notebook independent reconstruction | Recreate the complete workflow, including its order and required decisions, without a provided task skeleton |
+| 2 | Guided batches 4–6, attempt → correct → rebuild | Complete core workflow through final testing (19 cumulative cells) |
+| 3 | TODO-only reconstruction, then fade to framework-only prompts | Independently reconstruct all 19 core cells; progressively remove detailed hints |
+| 4 | Blank Notebook independent reconstruction | Recreate the complete workflow, including task order and required decisions, without a provided task skeleton |
 
 These are target timings for students with Python foundations, not a demonstrated classroom completion guarantee. Advance based on observed reconstruction ability rather than attendance.
 
@@ -43,28 +41,36 @@ These are target timings for students with Python foundations, not a demonstrate
 | 35–50 | Batch 3: DummyRegressor, validation predictions, RMSE and MAE. |
 | 50–60 | Hide teacher code; rebuild batches 1–3 with TODOs, run and correct. If time is short, finish the reconstruction before adding the next batch. |
 
-### Lesson 2 — Initial model
+### Lesson 2 — Initial model, tuning and final testing
 
 | Minutes | Activity |
 |---|---|
-| 0–15 | Reconstruct batches 1–3 with TODOs (without teacher code). |
-| 15–30 | C: ColumnTransformer, StandardScaler, OneHotEncoder. |
-| 30–45 | D1–D2: SGDRegressor, TransformedTargetRegressor and named Pipeline. |
-| 45–55 | E1–E2: fit, predict, evaluate and compare validation metrics. |
-| 55–60 | Independently reconstruct or correct batch 4's weakest code cells. |
+| 0–5 | Recall the first three batches and confirm the existing data and baseline outputs. |
+| 5–30 | Batch 4: ColumnTransformer, StandardScaler, OneHotEncoder, SGDRegressor, TransformedTargetRegressor, named Pipeline, training and validation comparison. |
+| 30–45 | Batch 5: concat train/validation, PredefinedSplit, parameter grid, GridSearchCV and best estimator. |
+| 45–55 | Batch 6: retrain baseline on train + validation, predict and evaluate the final test set. |
+| 55–60 | Rebuild or correct the weakest newly introduced cells. Record the outputs; do not tune on test results. |
 
-### Lesson 3 — Tune and test
+### Lesson 3 — Full reconstruction with fading scaffolds
 
 | Minutes | Activity |
 |---|---|
-| 0–20 | Cumulative reconstruction of batches 1–4; use TODOs and API reference, not the teacher code. |
-| 20–40 | Batch 5: concat train/validation, PredefinedSplit, parameter grid, GridSearchCV and best estimator. |
-| 40–50 | Batch 6: retrain baseline on train + validation, predict and evaluate the final test set. |
-| 50–60 | Rebuild the weakest F/G cells and record validation/test results and remaining issues. Do not tune based on test performance. |
+| 0–5 | Recall the workflow in order without viewing the teacher solution. |
+| 5–40 | Rebuild all 19 core cells in the Student Notebook using only TODOs and API references. |
+| 40–55 | Hide detailed TODOs; reconstruct selected weak batches from task headings and the overall framework alone. |
+| 55–60 | Run, check, correct and record remaining errors. |
 
-### Lessons 4–6 — Gradual removal of scaffolding
+Framework-only practice is integrated here rather than assigned an entire separate lesson. If full TODO-only reconstruction is unfinished, complete it before reducing prompts.
 
-Each 60-minute session: 5 minutes recall/plan, 45 minutes independent reconstruction, 10 minutes run/check/correct. In lesson 4 use the Student Notebook's detailed TODOs. In lesson 5 retain only the project framework and task headings (no detailed TODOs). In lesson 6 start a new empty Notebook; the dataset setup may be supplied and official API documentation or a cheat sheet may be used in every lesson. Rebuild without copying the teacher solution or previous completed cells.
+### Lesson 4 — Blank Notebook independent reconstruction
+
+| Minutes | Activity |
+|---|---|
+| 0–5 | Independently outline the complete workflow and required decisions. |
+| 5–50 | Rebuild the complete core workflow in a fresh blank Notebook. The dataset setup may be supplied; official API documentation and cheat sheets are allowed. Do not view the teacher solution, detailed TODOs, or copy previously completed cells. |
+| 50–60 | Run, check and correct the workflow; verify the chronological split, validation-based selection and final test evaluation. |
+
+Students who demonstrate the final independent reconstruction standard earlier may advance sooner. Students who need more time receive targeted practice; do not waive the independent reconstruction checkpoint.
 
 ## Checkpoints and feedback
 
@@ -77,6 +83,6 @@ Each 60-minute session: 5 minutes recall/plan, 45 minutes independent reconstruc
 
 ## Optional experiments and further analysis
 
-Stage 04 learning-rate comparison, scaling ablation, PolynomialFeatures, time-aware cross-validation, joint search and residual plots remain optional extensions, not prerequisites for the six core lessons. The required three-value learning-rate grid search remains in the core route. Regularization remains Course 1 Week 3. Use the [Model Analysis & Diagnosis resource map](../05_Resources/Model_Analysis_and_Diagnosis_Video_Map.md) alongside Project R in Course 2 Week 3 for deeper model analysis.
+Stage 04 learning-rate comparison, scaling ablation, PolynomialFeatures, time-aware cross-validation, joint search and residual plots remain optional extensions, not prerequisites for the four core lessons. The required three-value learning-rate grid search remains in the core route. Regularization remains Course 1 Week 3. Use the [Model Analysis & Diagnosis resource map](../05_Resources/Model_Analysis_and_Diagnosis_Video_Map.md) alongside Project R in Course 2 Week 3 for deeper model analysis.
 
-**Teaching decision:** the first three lessons progressively extend a single workflow instead of assigning an hour to each small batch. The last three lessons test reconstruction with reduced guidance. This project-specific schedule does not change the club's general lesson length or promotion standards.
+**Teaching decision:** the first two lessons progressively extend a single workflow instead of assigning an hour to each small batch. Lesson 3 combines TODO-only practice with framework-only remediation; lesson 4 verifies independent reconstruction. This project-specific schedule does not change the club's general lesson length or promotion standards.

@@ -30,4 +30,4 @@ Use the [selected video and practice map](../../05_Resources/Model_Analysis_and_
 
 ### Project 01 — Classroom training schedule
 
-[60-Minute Cumulative Training Plan](../../09_Teacher_Planning/Bike_Sharing_60min_Training_Plan.md): six code batches across the first three cumulative lessons, followed by TODO-only, framework-only and blank-Notebook reconstruction. Six 60-minute lessons; optional experiments remain separate.
+[60-Minute Cumulative Training Plan](../../09_Teacher_Planning/Bike_Sharing_60min_Training_Plan.md): six code batches across two guided lessons, followed by one TODO-only lesson with framework-only practice and one blank-Notebook reconstruction lesson. Four 60-minute lessons (240 minutes); optional experiments remain separate.

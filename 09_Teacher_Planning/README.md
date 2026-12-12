@@ -89,4 +89,4 @@ Use the cohort protocol after every three ordinary Sessions, at the end of each 
 - [External Access Verification Record](../10_Ready_to_Teach_Pack/External_Access_Verification_Record.md)
 
 Before formal graded use, verify current rules, exact student runtime, authenticated access, legal book access, private assessment security, and representative pilots.
-- [Bike Sharing Regression — 60-Minute Cumulative Training Plan](Bike_Sharing_60min_Training_Plan.md) — six 60-minute lessons, cumulative code practice and gradual removal of scaffolding.
+- [Bike Sharing Regression — 60-Minute Cumulative Training Plan](Bike_Sharing_60min_Training_Plan.md) — four 60-minute lessons, cumulative code practice and gradual removal of scaffolding.
