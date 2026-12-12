@@ -23,3 +23,7 @@ Aligned to the 2026-10-27 AI Scholars Club real-data project roadmap (4 core pro
 Project 01 is the applied integration project for Weeks 1–2. It focuses on regression and controlled optimization/feature experiments; **regularization is not a Bike Sharing Week 1–2 task**. Project 02 is the Week 3 classification project and includes L2 regularization in logistic regression. Manual lab 01G is grouped under Week 3 as a short mathematical bridge to regularization.
 
 R is a review of Projects 01–03. Projects 05–07 are selected extension labs; 08 is optional for the current NOAI/CAICP schedule. Finish 01 and 02 alongside Course 1 before staged mock exams. All external datasets require network access; teachers should pilot the Colab runtime before assignment.
+
+### Model Analysis & Diagnosis — Course 2 Week 3
+
+Use the [selected video and practice map](../../05_Resources/Model_Analysis_and_Diagnosis_Video_Map.md) alongside project R. Andrew Ng provides the core diagnostic concepts; selected Inria MOOC examples provide code practice; Stanford CS229 is an advanced extension. These resources do not add required experiments to Project 01.

@@ -114,3 +114,7 @@ The superseded grade-based pathway is preserved in the pre-cleanup archive branc
 ## ML Project Roadmap — Google Colab
 
 [Real-data projects aligned to Andrew Ng Course 1–3](06_Starter_Notebooks/ML_Project_Roadmap/README.md) — student editions with explanations, TODO tasks, experiments and evidence checks. Complete Projects 01–02 during Course 1; review project R and model comparison during Course 2.
+
+## Model Analysis & Diagnosis — L2/L3
+
+[Selected videos and practice map](05_Resources/Model_Analysis_and_Diagnosis_Video_Map.md) — Andrew Ng Course 2 Week 3, Stanford CS229 Lecture 12, and the Inria Scikit-learn MOOC (Modules 2–3). Study model diagnosis after the basic pipeline; use project R for practice and keep advanced experiments separate from the first Bike Sharing pass.
