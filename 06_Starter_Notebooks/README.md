@@ -31,3 +31,7 @@ Teacher solution notebooks and hidden labels belong in the private teacher-key r
 ## Real-data ML project roadmap
 
 [Student Google Colab notebooks — Course 1–3](ML_Project_Roadmap/README.md)
+
+## Ready-to-teach notebooks
+
+[Ready-to-Teach notebooks — Google Colab links](ready_to_teach/README.md)
