@@ -1,6 +1,6 @@
 # ML Project Roadmap — Student Colab Notebooks
 
-Aligned to the 2026-10-27 AI Scholars Club real-data project roadmap (4 core projects, 3 topic labs, 1 RL lab plus R review). Projects 01–02 require NumPy from first principles; later projects progressively use frameworks. Student notebooks deliberately omit core solutions. Use a personal Colab copy and submit evidence, not merely code. The teacher answers are distributed separately; never publish assessment solutions in this public repository.
+Aligned to the 2026-10-27 AI Scholars Club real-data project roadmap (4 core projects, 3 topic labs, 1 RL lab plus R review). Projects 01–02 use standard Scikit-learn APIs for their core workflows; any hand-written mathematical implementations are reserved for separate second-pass concept labs. Later projects progressively introduce additional frameworks. Student notebooks deliberately omit core solutions. Use a personal Colab copy and submit evidence, not merely code. The teacher answers are distributed separately; never publish assessment solutions in this public repository.
 
 | Unit | Course | Project | Colab |
 |---|---|---|---|
@@ -20,7 +20,7 @@ Aligned to the 2026-10-27 AI Scholars Club real-data project roadmap (4 core pro
 - **Week 2 — Regression with Multiple Input Variables:** multiple linear regression, vectorization, Gradient Descent in practice, Feature Scaling, checking convergence and choosing a learning rate, Feature Engineering, and Polynomial Regression.
 - **Week 3 — Classification:** Logistic Regression, decision boundary, classification cost function, Gradient Descent, overfitting, and Regularization.
 
-Project 01 is the applied integration project for Weeks 1–2. It focuses on regression and controlled optimization/feature experiments; **regularization is not a Bike Sharing Week 1–2 task**. Project 02 is the Week 3 classification project and includes L2 regularization in logistic regression. Manual lab 01G is grouped under Week 3 as a short mathematical bridge to regularization.
+Project 01 is the applied integration project for Weeks 1–2. It focuses on regression and controlled optimization/feature experiments; **regularization is not a Bike Sharing Week 1–2 task**. Project 02 is the Week 3 **LogisticRegression** binary classification project: StandardScaler + Pipeline + DummyClassifier baseline + stratified 60/20/20 split + classification metrics + GridSearchCV over built-in L2 parameter C. Handwritten sigmoid, binary cross-entropy and gradient descent are **not** required; revisit them separately only after the API project is independently reproducible. Manual lab 01G is grouped under Week 3 as a short mathematical bridge to regularization.
 
 R is a review of Projects 01–03. Projects 05–07 are selected extension labs; 08 is optional for the current NOAI/CAICP schedule. Finish 01 and 02 alongside Course 1 before staged mock exams. All external datasets require network access; teachers should pilot the Colab runtime before assignment.
 
