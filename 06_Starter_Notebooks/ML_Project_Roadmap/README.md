@@ -2,6 +2,8 @@
 
 Aligned to the 2026-10-27 AI Scholars Club real-data project roadmap (4 core projects, 3 topic labs, 1 RL lab plus R review). Projects 01–02 use standard Scikit-learn APIs for their core workflows; any hand-written mathematical implementations are reserved for separate second-pass concept labs. Later projects progressively introduce additional frameworks. Student notebooks deliberately omit core solutions. Use a personal Colab copy and submit evidence, not merely code. The teacher answers are distributed separately; never publish assessment solutions in this public repository.
 
+**Project 01 Quickstart (integration pilot):** [four-task workflow notebook](01_Bike_Sharing_Regression_Quickstart.ipynb) · [Open in Colab](https://colab.research.google.com/github/hbycwyh2008/AI-Scholars-Club/blob/main/06_Starter_Notebooks/ML_Project_Roadmap/01_Bike_Sharing_Regression_Quickstart.ipynb). A minimal runnable practice and check-in pilot with provided preprocessing and tuning. It does not replace the full 19-task student workbook, required checkpoints, or mastery gate below.
+
 | Unit | Course | Project | Colab |
 |---|---|---|---|
 | 01 | C1 Week 1–2 | [Bike Sharing Regression / 共享单车租借量预测](01_Bike_Sharing_Regression_Student.ipynb) | [![Open in Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/hbycwyh2008/AI-Scholars-Club/blob/main/06_Starter_Notebooks/ML_Project_Roadmap/01_Bike_Sharing_Regression_Student.ipynb) |
