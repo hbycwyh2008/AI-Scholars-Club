@@ -45,3 +45,7 @@ Use the [selected video and practice map](../../05_Resources/Model_Analysis_and_
 ### Project 01 — Classroom training schedule
 
 [60-Minute Cumulative Training Plan](../../09_Teacher_Planning/Bike_Sharing_60min_Training_Plan.md): six code batches across two guided lessons, followed by one TODO-only lesson with framework-only practice and one blank-Notebook reconstruction lesson. Four 60-minute lessons (240 minutes); optional experiments remain separate.
+
+### Writing a research report / 撰写实验报告
+
+After completing Bike Sharing, use the [bilingual research report template](../../03_Templates/ML_Research_Report_Template_Bilingual.md) and [writing poster](../../08_Public_Documents/posters/ML_Research_Report_Writing_Guide.png) for a teacher-assigned report. Follow Proposal → Midterm Checkpoint → Final Report; use your own experiment evidence and disclose all AI assistance under the template's AI-use constraints. This is report-writing guidance, not a change to notebook tasks or scheduled mastery gates.
