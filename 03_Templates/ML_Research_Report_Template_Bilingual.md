@@ -175,6 +175,15 @@ Report unsupported or inconclusive hypotheses honestly. An unsupported hypothesi
 - **Transparency / 透明披露:** Record all AI assistance, including language polishing and translation. If none was used, explicitly declare it. Keep supporting prompts and relevant responses for the teacher if requested; do not publish private information. / 记录所有 AI 辅助，包括语言润色和翻译；未使用则明确声明。保留必要提示词与回复供教师核查，不公开隐私信息。
 - **When unsure / 不确定时:** Ask the teacher before using AI in a way not covered here. / 超出上述范围时，先向老师确认。
 
+### Mandatory website submission rule | 网站提交强制规则
+
+**NO PASTE — manually type all student work in the website. Pasting into a student answer, notebook code, or research-report field is a violation of this course's academic integrity policy. / 禁止粘贴：网站内的学生答案、Notebook 代码与实验报告必须本人逐字输入。向这些填写区粘贴内容，属于本课程学术诚信违规。**
+
+- Do not paste text or code from AI, websites, classmates, documents, repositories, or external IDEs, including content you previously wrote yourself. / 不得从 AI、网页、同学、文档、仓库或外部 IDE 粘贴文字与代码，即使该内容此前由自己撰写。
+- Read the poster, template, documentation and permitted hints as references; enter your own work directly in the website. Do not paste the template or any generated response into answer or report fields. / 海报、模板、文档及允许的提示仅供阅读参考，学生应在网站内直接输入自己的成果，不得将模板或生成内容粘贴到作答区或报告区。
+- Do not bypass the rule through automated insertion, scripted input, or manually transcribing another person's or AI-generated solution as your own. / 不得通过自动填入、脚本输入等方式规避规则，也不得将他人或 AI 生成的答案手动照抄为自己的成果。
+- Disclosure does not authorize prohibited copying or pasting. / 披露 AI 使用情况不能使被禁止的复制、粘贴行为变得合规。
+
 ### AI usage log | AI 使用记录
 
 Complete one row per assisted task; add rows as necessary. / 每项 AI 辅助任务填写一行，可增加行。
@@ -192,6 +201,7 @@ Complete one row per assisted task; add rows as necessary. / 每项 AI 辅助任
 - [ ] Tables and figures come from my own reproducible experiments. / 表格及图形来自我实际运行、可复现的实验。
 - [ ] I assessed each hypothesis, explained limitations, and answered the original question. / 逐项验证假设、说明局限并回答原问题。
 - [ ] My notebook, references, and AI use disclosure are complete. / Notebook、参考资料及 AI 使用记录齐全。
+- [ ] I manually entered my own student work on the website; I did not paste or bypass input rules. / 我在网站内亲自输入自己的成果，未粘贴或规避输入规则。
 
 | Criterion / 评价维度 | Points / 分值 |
 |---|---:|
